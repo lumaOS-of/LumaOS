@@ -13,8 +13,7 @@ Inspection of the ISO filesystem found:
 | Path | Size | What is known |
 | --- | ---: | --- |
 | `KERNEL.BIN` | 14,336 bytes | A file named as a kernel. Its implementation and runtime behavior have not been independently verified. |
-| `PADDING.BIN` | 314,511,360 bytes | A file named as padding. Its purpose beyond its name has not been verified. |
-
+|`all other files are hidden.`
 The ISO is 314,572,800 bytes. SHA-256:
 
 `EBB635DED38B63F89355F9860EC4513411CB6F5DC5A1B7B55A93F7F71D0266D2`
